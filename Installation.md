@@ -15,5 +15,5 @@
 ### Music server installation
 Download the [music-server](https://github.com/EvoTM/EvoSC/raw/master/core/Modules/music-client/music-server.zip) and extract it to your webserver with the ogg-files. Copy the `music.config.json` from the music-client-module directory to your config directory and set `url` to the URL of your webserver.
 
-# InstaInstallation with Archive
+# Installation with Archive
 An ready to deploy zip-archive will be made avilable on release of version 1.0. If you do not know how to use composer and git, please wait for the official release. We do not have the time or ressources to help you set up an unfinished software.
