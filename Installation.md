@@ -7,8 +7,6 @@
 5. Run EvoSC with `php esc run`
 6. Follow the setup guide
 
-| ⚠ If the cache and log folder are not created automatically, you need to create them and restart the controller. |
-| --- |
 ###### Updating a github installation
 1. Go to the EvoSC directory you want to update and run `git pull`. 
 
