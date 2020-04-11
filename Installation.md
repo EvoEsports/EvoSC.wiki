@@ -1,5 +1,5 @@
 # Installation with git
-**You need at least php7.2 and composer**
+**You need at least php7.4 and composer**
 1. Go to the directory you want EvoSC to be installed.
 2. Execute `git clone https://github.com/EvoTM/EvoSC.git`
 3. Go to the directory with `cd EvoSC`
